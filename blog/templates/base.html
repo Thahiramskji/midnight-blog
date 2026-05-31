@@ -1,0 +1,132 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}MIDNIGHT{% endblock %}</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+        body{
+            font-family:'Inter',sans-serif;
+            background:#0b0f1a;
+            color:white;
+        }
+
+        .sidebar-transition{
+            transition: transform .3s ease;
+        }
+    </style>
+
+    {% block extra_css %}
+    {% endblock %}
+</head>
+
+<body>
+
+<!-- Overlay -->
+<div id="sidebar-overlay"
+class="fixed inset-0 bg-black bg-opacity-60 z-40 hidden opacity-0 transition-opacity duration-300"
+onclick="toggleSidebar()"></div>
+
+<!-- Sidebar -->
+<div id="sidebar"
+class="fixed top-0 left-0 h-full w-72 bg-[#161b2b] z-50 transform -translate-x-full sidebar-transition p-8 shadow-2xl">
+
+    <h2 class="text-2xl font-bold mb-12 tracking-widest uppercase">
+        MIDNIGHT
+    </h2>
+
+    <nav class="space-y-8">
+
+        <a href="{% url 'home' %}"
+           class="flex items-center space-x-4 text-gray-400 hover:text-white">
+
+            <i class="fa-solid fa-house w-6"></i>
+            <span>Home</span>
+        </a>
+
+        <a href="{% url 'article_list' %}"
+           class="flex items-center space-x-4 text-gray-400 hover:text-white">
+
+            <i class="fa-solid fa-file-lines w-6"></i>
+            <span>Daftar Artikel</span>
+        </a>
+
+        <a href="{% url 'about' %}"
+           class="flex items-center space-x-4 text-gray-400 hover:text-white">
+
+            <i class="fa-solid fa-users w-6"></i>
+            <span>Tentang Kami</span>
+        </a>
+
+        <a href="{% url 'contact' %}"
+           class="flex items-center space-x-4 text-gray-400 hover:text-white">
+
+            <i class="fa-solid fa-envelope w-6"></i>
+            <span>Kontak</span>
+        </a>
+
+    </nav>
+
+</div>
+
+<!-- Navbar -->
+<nav class="sticky top-0 z-30 bg-[#0b0f1a] px-6 py-5 flex justify-between items-center border-b border-gray-800">
+
+    <button onclick="toggleSidebar()" class="text-2xl">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <h1 class="text-xl font-bold tracking-widest">
+        MIDNIGHT
+    </h1>
+
+    <button>
+        <i class="fa-solid fa-magnifying-glass"></i>
+    </button>
+
+</nav>
+
+{% block content %}
+{% endblock %}
+
+<script>
+
+function toggleSidebar(){
+
+    const sidebar=document.getElementById('sidebar');
+    const overlay=document.getElementById('sidebar-overlay');
+
+    if(sidebar.classList.contains('-translate-x-full')){
+
+        sidebar.classList.remove('-translate-x-full');
+        overlay.classList.remove('hidden');
+
+        setTimeout(()=>{
+            overlay.classList.add('opacity-100');
+        },10);
+
+    }else{
+
+        sidebar.classList.add('-translate-x-full');
+        overlay.classList.remove('opacity-100');
+
+        setTimeout(()=>{
+            overlay.classList.add('hidden');
+        },300);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>

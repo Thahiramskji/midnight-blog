@@ -1,0 +1,116 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Tentang Kami
+{% endblock %}
+
+{% block content %}
+
+<main class="w-full px-6 py-12 max-w-4xl mx-auto">
+
+    <header class="text-center mb-16">
+        <h2 class="text-3xl font-bold text-white mb-6">
+            Tentang Blog Kami
+        </h2>
+        <p class="text-lg leading-relaxed text-gray-400">
+            MIDNIGHT adalah ruang editorial digital yang didedikasikan untuk eksplorasi teknologi, desain, dan budaya masa depan melalui lensa minimalisme intelektual. Kami percaya bahwa kejelasan adalah kemewahan baru di era informasi yang bising.
+        </p>
+    </header>
+
+    <!-- seluruh isi halaman about -->
+    <!-- Main Content -->
+    <main class="w-full px-6 py-12 max-w-4xl mx-auto">
+        
+     
+
+        <!-- Card Misi Kami -->
+        <section class="custom-card p-8 mb-8 border border-white/5">
+            <span class="text-[10px] font-bold text-blue-400 uppercase tracking-widest block mb-4">Misi Kami</span>
+            <h3 class="text-2xl font-bold text-white mb-6 leading-tight">
+                Mengkurasi Kejelasan dalam Kegelapan Informasi.
+            </h3>
+            <p class="text-gray-400 leading-relaxed">
+                Setiap artikel di MIDNIGHT melewati proses kurasi yang ketat. Kami tidak hanya mengejar tren, kami mencari substansi yang memberikan nilai jangka panjang bagi pembaca yang menghargai kedalaman dan estetika.
+            </p>
+        </section>
+
+        <!-- Card Minimalisme -->
+        <section class="custom-card p-10 mb-16 text-center border border-white/5">
+            <div class="flex justify-center space-x-1 mb-6">
+                <i class="fa-solid fa-sparkles text-3xl text-gray-300"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-2">Minimalisme</h3>
+            <p class="text-gray-400">Fokus pada apa yang benar-benar penting.</p>
+        </section>
+
+        <!-- Di Balik Layar -->
+        <section class="mb-16">
+            <span class="text-[10px] font-bold text-gray-500 uppercase tracking-widest block mb-4">Di Balik Layar</span>
+            <h3 class="text-3xl font-bold text-white mb-8">Dibangun oleh Para Pemikir Kreatif.</h3>
+            <p class="text-gray-400 leading-relaxed mb-10">
+                Dibuat oleh tim kecil desainer dan pengembang yang memiliki visi yang sama: menghadirkan konten berkualitas tinggi dalam antarmuka yang tidak mengalihkan perhatian. Kami percaya desain bukan hanya tentang tampilan, tapi tentang bagaimana perasaan Anda saat membaca.
+            </p>
+
+            <!-- Fitur List -->
+            <div class="space-y-6">
+                <div class="flex items-start space-x-4">
+                    <div class="w-12 h-12 flex-shrink-0 flex items-center justify-center bg-[#1e293b] rounded-full text-blue-400">
+                        <i class="fa-solid fa-shield-check text-xl"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold">Kualitas Terjamin</h4>
+                        <p class="text-sm text-gray-500">Konten yang diverifikasi oleh ahli industri.</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4">
+                    <div class="w-12 h-12 flex-shrink-0 flex items-center justify-center bg-[#1e293b] rounded-full text-gray-400">
+                        <i class="fa-solid fa-eye-slash text-xl"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold">Privasi Utama</h4>
+                        <p class="text-sm text-gray-500">Tanpa iklan yang mengganggu kenyamanan Anda.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Teknologi Section -->
+        <section class="mb-20">
+            <h3 class="text-2xl font-bold text-white text-center mb-12">
+                Teknologi <span class="underline-custom">yang</span> Digunakan
+            </h3>
+
+            <!-- Grid Teknologi -->
+            <div class="grid grid-cols-2 gap-4">
+                <div class="tech-card p-8 flex flex-col items-center justify-center text-center">
+                    <i class="fa-solid fa-code text-2xl text-gray-400 mb-4"></i>
+                    <span class="text-gray-300 font-medium text-sm tracking-wide">Tailwind CSS</span>
+                </div>
+                <div class="tech-card p-8 flex flex-col items-center justify-center text-center">
+                    <span class="text-xl font-bold text-gray-400 mb-4">JS</span>
+                    <span class="text-gray-300 font-medium text-sm tracking-wide">Modern JS</span>
+                </div>
+                <div class="tech-card p-8 flex flex-col items-center justify-center text-center">
+                    <i class="fa-solid fa-gauge-high text-2xl text-gray-400 mb-4"></i>
+                    <span class="text-gray-300 font-medium text-sm tracking-wide">Performance</span>
+                </div>
+                <div class="tech-card p-8 flex flex-col items-center justify-center text-center">
+                    <i class="fa-solid fa-palette text-2xl text-gray-400 mb-4"></i>
+                    <span class="text-gray-300 font-medium text-sm tracking-wide">Material Design</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full py-20 px-8 text-center border-t border-white/5 bg-[#070b14]">
+        <h2 class="text-xl font-bold mb-6 tracking-[0.2em] text-white uppercase">MIDNIGHT</h2>
+        <p class="text-gray-600 text-[11px] tracking-wide uppercase">
+            &copy; 2024 MIDNIGHT Editorial. All rights reserved.
+        </p>
+    </footer>
+
+</main>
+
+{% endblock %}

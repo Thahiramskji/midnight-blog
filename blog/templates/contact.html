@@ -1,0 +1,99 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Kontak
+{% endblock %}
+
+{% block content %}
+
+<main class="w-full px-6 py-12 max-w-4xl mx-auto">
+
+    <header class="text-center mb-16">
+        <h2 class="text-4xl font-bold text-white mb-6">
+            Hubungi Kami
+        </h2>
+        <p class="text-gray-400 text-lg leading-relaxed max-w-2xl mx-auto">
+            Kami terbuka untuk diskusi, kolaborasi, atau sekadar berbagi ide. Silakan kirimkan pesan Anda melalui formulir di bawah ini.
+        </p>
+    </header>
+
+    <!-- seluruh isi halaman contact -->
+    <!-- Main Content -->
+    <main class="w-full px-6 py-12 max-w-4xl mx-auto">
+        
+       
+
+        <!-- Info Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+            <!-- Email Card -->
+            <div class="custom-card p-8 flex flex-col items-start">
+                <div class="w-12 h-12 bg-[#161b2b] rounded-full flex items-center justify-center mb-6">
+                    <i class="fa-regular fa-envelope text-xl text-gray-300"></i>
+                </div>
+                <span class="text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-2">Email Kami</span>
+                <h3 class="text-xl font-bold text-white">hello@midnight.editorial</h3>
+            </div>
+
+            <!-- Social Card -->
+            <div class="custom-card p-8 flex flex-col items-start">
+                <div class="w-12 h-12 bg-[#161b2b] rounded-full flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-share-nodes text-xl text-gray-300"></i>
+                </div>
+                <span class="text-[10px] font-bold text-gray-500 uppercase tracking-widest mb-2">Ikuti Kami</span>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-white font-semibold hover:text-blue-400 transition">Twitter</a>
+                    <a href="#" class="text-white font-semibold hover:text-blue-400 transition">Instagram</a>
+                    <a href="#" class="text-white font-semibold hover:text-blue-400 transition">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Office Image Card -->
+        <div class="custom-card relative h-56 w-full overflow-hidden mb-8 flex items-center justify-center text-center px-10">
+            <!-- Ganti URL ini dengan gambar kantor gelap yang diinginkan -->
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1200" 
+                 alt="Office" class="absolute inset-0 w-full h-full object-cover opacity-20 grayscale">
+            <p class="relative z-10 text-gray-400 font-medium leading-relaxed">
+                Kantor pusat kami beroperasi secara remote <br> dari Jakarta & London.
+            </p>
+        </div>
+
+        <!-- Contact Form Card -->
+        <div class="custom-card p-8 md:p-12 border border-white/5">
+            <form action="#" class="space-y-6">
+                <div>
+                    <label class="block text-sm font-semibold text-gray-400 mb-2">Nama Lengkap</label>
+                    <input type="text" placeholder="Maulana" class="input-field w-full px-5 py-4 rounded-xl text-base">
+                </div>
+                
+                <div>
+                    <label class="block text-sm font-semibold text-gray-400 mb-2">Alamat Email</label>
+                    <input type="email" placeholder="maulana@gmail.com" class="input-field w-full px-5 py-4 rounded-xl text-base">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-gray-400 mb-2">Pesan Anda</label>
+                    <textarea rows="5" placeholder="Tuliskan pesan atau pertanyaan Anda di sini..." 
+                              class="input-field w-full px-5 py-4 rounded-xl text-base resize-none"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-[#0062d1] hover:bg-blue-600 text-white font-bold py-5 rounded-full shadow-lg transition-all transform hover:scale-[1.02] active:scale-95 text-lg">
+                    Kirim Pesan
+                </button>
+            </form>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full bg-[#070b14] py-16 px-8 text-center border-t border-gray-900 mt-20">
+        <h2 class="text-xl font-bold mb-6 tracking-[0.2em] uppercase text-white">MIDNIGHT</h2>
+        <p class="text-gray-600 text-[11px] tracking-wide uppercase">
+            &copy; 2024 MIDNIGHT Editorial. All rights reserved.
+        </p>
+    </footer>
+
+
+</main>
+
+{% endblock %}
